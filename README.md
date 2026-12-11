@@ -14,4 +14,5 @@ This repository contains code and configuration files for Google Cloud Data Anal
 
 
 ##Architecture
+
 <img width="1099" height="425" alt="image" src="https://github.com/user-attachments/assets/176d116c-2bcd-4cd3-840b-a0bee3470a1b" />
